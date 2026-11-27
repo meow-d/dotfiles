@@ -38,7 +38,7 @@ personal dotfiles, managed using yadm, not intended for public use obviously. sc
   - mpv
 
 ## install
-for my own reference
+for my own reference, don't actually expect this to work
 
 ```sh
 # packages
