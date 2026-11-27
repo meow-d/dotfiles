@@ -4,5 +4,5 @@ After=graphical-session.target
 Requisite=graphical-session.target
 
 [Service]
-ExecStart=/usr/bin/swaybg -c 000000 -m stretch -i "%h/Pictures/Wallpapers/wallhaven-xe761z_adjusted.webp"
+ExecStart=/usr/bin/swaybg -c ffffff -m fill -i "%h/Pictures/art/art more like goals/89204270_p11.jpg"
 Restart=on-failure

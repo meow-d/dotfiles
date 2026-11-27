@@ -1,8 +1,12 @@
 {
     // https://github.com/Alexays/Waybar/wiki/
 
+    // sligthly outdated unofficial schema
+    "$schema": "https://raw.githubusercontent.com/Magniquick/waybar-config-schema/main/schema.json",
+
     // misc
     "layer": "top",
+    "position": "bottom",
 
     // enabled modules
     "modules-left": [
@@ -23,8 +27,8 @@
     "pulseaudio": {
         "format": "{volume}% {icon}",
         "format-bluetooth": "{volume}% {icon}",
-        "format-bluetooth-muted": " {icon}",
-        "format-muted": "",
+        "format-bluetooth-muted": " {icon}",
+        "format-muted": "",
         "format-source": "{volume}% ",
         "format-source-muted": "",
         "format-icons": {

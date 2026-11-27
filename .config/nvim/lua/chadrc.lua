@@ -6,29 +6,29 @@
 local M = {}
 
 M.base46 = {
-  theme = "pastelDark",
+  theme = "oceanic-light",
   transparency = true,
 
   hl_add = {
-    RenderMarkdownH1Bg = { bg = "#744955" },
-    RenderMarkdownH2Bg = { bg = "#744955" },
-    RenderMarkdownH3Bg = { bg = "#744955" },
-    RenderMarkdownH4Bg = { bg = "#744955" },
-    RenderMarkdownH5Bg = { bg = "#744955" },
-    RenderMarkdownH6Bg = { bg = "#744955" },
+    RenderMarkdownH1Bg = { bg = "#E9D3D8" },
+    RenderMarkdownH2Bg = { bg = "#E9D3D8" },
+    RenderMarkdownH3Bg = { bg = "#E9D3D8" },
+    RenderMarkdownH4Bg = { bg = "#E9D3D8" },
+    RenderMarkdownH5Bg = { bg = "#E9D3D8" },
+    RenderMarkdownH6Bg = { bg = "#E9D3D8" },
   },
 
   ---@diagnostic disable
   changed_themes = {
-    pastelDark = {
+    ["oceanic-next-light"] = {
       base_16 = {
-        base02 = "#733B4B",
+        base02 = "#E4CDD3",
       },
       base_30 = {
-        grey = "#575E66",
-        grey_fg = "#888888",
-        light_grey = "#888888",
-        line = "#575E66",
+        grey = "#98A0A9",
+        grey_fg = "#65737E",
+        light_grey = "#8A9199",
+        line = "#98A0A9",
       },
     },
   },

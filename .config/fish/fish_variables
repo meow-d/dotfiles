@@ -9,10 +9,11 @@ SETUVAR FZF_PREVIEW_DIR_CMD:ls
 SETUVAR FZF_PREVIEW_FILE_CMD:head\x20\x2dn\x2010
 SETUVAR FZF_TMUX_HEIGHT:40\x25
 SETUVAR --export MARONNE:1000
+SETUVAR --export REACT_TERMINAL:kitty
 SETUVAR --export SHELL:/usr/bin/fish
 SETUVAR --export UID:1000
-SETUVAR --export __ABBR_TIPS_KEYS:s\x1en\x1enn\x1ef\x1efi\x1efs\x1efu\x1er\x1eri\x1eru\x1edi\x1exo\x1ea__icat\x1ea__ls\x1e\x2dadd\x1ep\x1esudo\x1e\x22sudo\x1ea__\x1ea__ls
-SETUVAR --export __ABBR_TIPS_VALUES:sudo\x1emicro\x1esudoedit\x1eflatpak\x1eflatpak\x20install\x1eflatpak\x20search\x1eflatpak\x20uninstall\x1erpm\x2dostree\x1erpm\x2dostree\x20install\x1erpm\x2dostree\x20uninstall\x1esudo\x20dnf\x20install\x20\x2dy\x1exdg\x2dopen\x1ekitty\x20\x2bkitten\x20icat\x1eeza\x20\x2d\x2dicons\x1esr\x20\x22sudo\x20rpm\x2dostree\x20apply\x2dlive\x20\x2d\x2dallow\x2dreplacement\x1epodman\x20\x1ep\x20\x2d\x2dcommand\x20sudo\x20podman\x1ep\x22\x20\x22sudo\x20podman\x1e\x1eecho
+SETUVAR --export __ABBR_TIPS_KEYS:s\x1en\x1enn\x1ef\x1efi\x1efs\x1efu\x1er\x1eri\x1eru\x1edi\x1exo\x1ea__icat\x1ea__ls\x1e\x2dadd\x1ep\x1esudo\x1e\x22sudo\x1ea__\x1ea__ls\x1ea__docker
+SETUVAR --export __ABBR_TIPS_VALUES:sudo\x1emicro\x1esudoedit\x1eflatpak\x1eflatpak\x20install\x1eflatpak\x20search\x1eflatpak\x20uninstall\x1erpm\x2dostree\x1erpm\x2dostree\x20install\x1erpm\x2dostree\x20uninstall\x1esudo\x20dnf\x20install\x20\x2dy\x1exdg\x2dopen\x1ekitty\x20\x2bkitten\x20icat\x1eeza\x20\x2d\x2dicons\x1esr\x20\x22sudo\x20rpm\x2dostree\x20apply\x2dlive\x20\x2d\x2dallow\x2dreplacement\x1epodman\x20\x1ep\x20\x2d\x2dcommand\x20sudo\x20podman\x1ep\x22\x20\x22sudo\x20podman\x1e\x1eecho\x1epodman
 SETUVAR __fish_initialized:3800
 SETUVAR _fish_abbr_f:flatpak
 SETUVAR _fish_abbr_fi:flatpak\x20install
@@ -88,5 +89,5 @@ SETUVAR fish_pager_color_selected_background:\x2dr
 SETUVAR fish_pager_color_selected_completion:\x1d
 SETUVAR fish_pager_color_selected_description:\x1d
 SETUVAR fish_pager_color_selected_prefix:\x1d
-SETUVAR fish_user_paths:/data/data/com\x2etermux/files/home/\x2elocal/bin\x1e/home/meow_d/\x2ecache/rebar3/bin\x1e/home/meow_d/\x2eopencode/bin\x1e/home/meow_d/\x2elocal/lib/dart\x2dsdk/bin\x1e/var/home/meow_d/Android/Sdk/platform\x2dtools\x1e/var/home/meow_d/\x2epub\x2dcache/bin\x1e/var/home/meow_d/\x2econfig/herd\x2dlite/bin\x1e/var/home/meow_d/Android/cmdline\x2dtools/latest/bin\x1e/var/home/meow_d/\x2elocal/lib/android_sdk/cmdline\x2dtools/latest/cmdline\x2dtools/latest/bin\x1e/var/home/meow_d/\x2elocal/lib/android_sdk/cmdline\x2dtools/bin\x1e/var/home/meow_d/\x2elocal/lib/flutter/bin\x1e/home/meow_d/go/bin\x1e/usr/local/cuda\x2d12\x2e6/bin\x1e/home/meow_d/bin\x1e/home/meow_d/\x2elocal/bin\x1e/var/home/meow_d/\x2elocal/podman/bin\x1e/var/home/meow_d/\x2elocal/bin\x1e/var/home/meow_d/\x2ecargo/bin\x1e/home/purecatprsn/\x2elocal/bin
+SETUVAR fish_user_paths:/home/meow_d/Android/platform\x2dtools\x1e/home/meow_d/Android/cmdline\x2dtools/bin\x1e/data/data/com\x2etermux/files/home/\x2elocal/bin\x1e/home/meow_d/\x2ecache/rebar3/bin\x1e/home/meow_d/\x2eopencode/bin\x1e/home/meow_d/\x2elocal/lib/dart\x2dsdk/bin\x1e/var/home/meow_d/Android/Sdk/platform\x2dtools\x1e/var/home/meow_d/\x2epub\x2dcache/bin\x1e/var/home/meow_d/\x2econfig/herd\x2dlite/bin\x1e/var/home/meow_d/Android/cmdline\x2dtools/latest/bin\x1e/var/home/meow_d/\x2elocal/lib/android_sdk/cmdline\x2dtools/latest/cmdline\x2dtools/latest/bin\x1e/var/home/meow_d/\x2elocal/lib/android_sdk/cmdline\x2dtools/bin\x1e/var/home/meow_d/\x2elocal/lib/flutter/bin\x1e/home/meow_d/go/bin\x1e/usr/local/cuda\x2d12\x2e6/bin\x1e/home/meow_d/bin\x1e/home/meow_d/\x2elocal/bin\x1e/var/home/meow_d/\x2elocal/podman/bin\x1e/var/home/meow_d/\x2elocal/bin\x1e/var/home/meow_d/\x2ecargo/bin\x1e/home/purecatprsn/\x2elocal/bin
 SETUVAR zoxide_cmd:cd

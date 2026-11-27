@@ -7,12 +7,14 @@ set -x STARSHIP_LOG error
 set -x VISUAL nvim
 set -x EDITOR $VISUAL
 set -x PODMAN_COMPOSE_PROVIDER /usr/bin/podman-compose
+set -x ANDROID_HOME $HOME/Android/
 fish_add_path $HOME/.local/bin
 fish_add_path $HOME/go/bin
 fish_add_path $HOME/.local/lib/flutter/bin
 fish_add_path $HOME/.local/lib/dart-sdk/bin
 fish_add_path $HOME/.cache/rebar3/bin
 fish_add_path $HOME/.opencode/bin
+fish_add_path $HOME/Android/cmdline-tools/bin
 
 eval (ssh-agent -c) > /dev/null
 
@@ -66,9 +68,8 @@ abbr --add s sudo
 abbr --add n $VISUAL
 abbr --add nn sudoedit
 abbr --add vim nvim
-abbr --add code "code --enable-features=UseOzonePlatform --ozone-platform=wayland"
 
-abbr --add rm trash-put
+#abbr --add rm trash-put
 abbr --add t trash-put
 
 abbr --add xo xdg-open
@@ -119,11 +120,14 @@ abbr --add gb "git branch"
 abbr --add gm "git merge"
 abbr --add gri "git rebase -i"
 
-abbr --add gl "git l"
+abbr --add gl "git log --graph --all --decorate --pretty='format:%C(auto)%h%d %C(bold)%an%C(reset) %s %C(dim)(%ar)'"
+abbr --add glp "git log --patch"
 abbr --add gsh "git show"
 
 abbr --add gst "git stash"
 abbr --add gstp "git stash pop"
+
+alias docker=podman
 
 
 ### fastfetch

@@ -1,82 +1,35 @@
 /* === global === */
 * {
   font-family:
-    Caveat,
+    Adwaita Sans,
     Monofoki Nerd Font,
     Zen Maru Gothic,
     ZCOOL KuaiLe;
   font-size: 14pt;
-  font-weight: 700;
-  color: white;
-  text-shadow:
-    0px 0px 5px white,
-    0px 0px 5px white,
-    0px 0px 7px white,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black;
-  margin: 0;
+  font-weight: 300;
+  color: black;
 }
 
 #waybar {
-  background-color: rgba(0, 0, 0, 0.5);
+  background-color: rgba(0, 0, 0, 0);
 }
 
-#waybar > * {
-  padding: 0 5px;
+#waybar>* {
+  padding: 0 0px;
 }
 
 /* === modules === */
 .module {
   border-radius: 0 0 6px 6px;
   margin: 0px 3px;
-  padding: 0px 12px;
+  padding: 0px 18px;
   background-color: transparent;
 }
 
-#workspaces button:hover > *,
-.module:hover > * ,
+#workspaces button:hover>*,
+.module:hover>*,
 .module:hover {
-  font-family:
-    Caveat Brush,
-    Monofoki Nerd Font,
-    Zen Maru Gothic,
-    ZCOOL KuaiLe;
-  text-shadow:
-    0px 0px 7px white,
-    0px 0px 7px white,
-    0px 0px 7px white,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black;
-}
-
-/* .module:active doesn't do anything actually... */
-#workspaces button:active > *,
-.module:active {
-  font-family:
-    Caveat,
-    Monofoki Nerd Font,
-    Zen Maru Gothic,
-    ZCOOL KuaiLe;
+  color: #555;
 }
 
 #waybar.hidden {
@@ -95,14 +48,11 @@
 }
 
 /* the rest */
-#workspaces button.active > * {
-  text-shadow:
-    0px 0px 5px white,
-    0px 0px 5px white,
-    0px 0px 7px white;
+#workspaces button.active>* {
+  text-decoration: solid underline;
 }
 
-#workspaces button:hover > * {
+#workspaces button:hover>* {
   text-decoration: solid underline;
 }
 
@@ -124,45 +74,45 @@ tooltip label {
 /* === module colors === */
 /*
 #clock {
-  background-color: #89b4fa;
+background-color: #89b4fa;
 }
 #custom-power {
-  background-color: #f38ba8;
+background-color: #f38ba8;
 }
 #custom-reboot {
-  background-color: #a6e3a1;
+background-color: #a6e3a1;
 }
 #bluetooth {
-  background-color: #f9e2af;
+background-color: #f9e2af;
 }
 #battery {
-  background-color: #cba6f7;
+background-color: #cba6f7;
 }
 #pulseaudio {
-  background-color: #89dceb;
+background-color: #89dceb;
 }
 #backlight {
-  background-color: #a6a3a1;
+background-color: #a6a3a1;
 }
 #custom-temperature {
-  background-color: #74c7ec;
+background-color: #74c7ec;
 }
 #memory {
-  background-color: #f7768e;
+background-color: #f7768e;
 }
 #cpu {
-  background-color: #f38ba8;
+background-color: #f38ba8;
 }
 #network {
-  background-color: #fab387;
+background-color: #fab387;
 }
 #custom-lock {
-  background-color: #94e2d5;
+background-color: #94e2d5;
 }
 #window {
-  background-color: #74c7ec;
+background-color: #74c7ec;
 }
 #tray {
-  background-color: rgba(36, 36, 52, 1);
+background-color: rgba(36, 36, 52, 1);
 }
 */
