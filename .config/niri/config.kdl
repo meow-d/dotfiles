@@ -140,11 +140,12 @@ window-rule {
 
 
 layer-rule {
-    match namespace="waybar"
-    // match namespace="swaync-control-center"
+    //match namespace="waybar"
+    match namespace="swaync-control-center"
+    match namespace="launcher"
 
     background-effect {
-        blur false
+        blur true
         xray false
     }
 }
@@ -153,22 +154,39 @@ blur {
     passes 1
     offset 5.0
     noise 0.05
-    // saturation 1
+    saturation 1
 }
 
 
 // cursor
 cursor {
     xcursor-theme "PJSK Mizuki Animated"
-    // hide-when-typing
+    hide-when-typing
     hide-after-inactive-ms 9000
 }
 
 
 // animations
-include "animations/blur.kdl"
+//include "animations/blur.kdl"
 
 animations {
+    window-open {
+        duration-ms 400
+        curve "cubic-bezier" 1 0 0 1
+        custom-shader r"
+        vec4 open_color(vec3 coords_geo, vec3 size_geo) {
+            float p = niri_clamped_progress;
+
+            coords_geo.y -= 1.0 - p;
+
+            vec3 coords_tex = niri_geo_to_tex * coords_geo;
+            vec4 color = texture2D(niri_tex, coords_tex.st);
+
+            return color;
+        }
+        "
+    }
+
     workspace-switch {
         // spring damping-ratio=1.5 stiffness=1000 epsilon=0.0001
     }

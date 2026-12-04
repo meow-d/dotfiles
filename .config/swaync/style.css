@@ -1,13 +1,13 @@
 /* fonts */
 * {
   font-family:
-    Caveat,
+    Adwaita Sans,
     Monofoki Nerd Font,
     Zen Maru Gothic,
     ZCOOL KuaiLe;
-  font-size: 18pt;
-  font-weight: 700;
-  color: white;
+  font-size: 16pt;
+  font-weight: normal;
+  color: black;
 }
 
 /* unset styles */
@@ -18,35 +18,39 @@
   box-shadow: none;
 }
 
+
 /* animations */
 @keyframes slideIn {
   from {
-    transform: translateY(-20px);
-    opacity: 0;
+    transform: translateX(500px);
+    /* opacity: 0; */
   }
+
   to {
-    transform: translateY(0);
+    transform: translateX(0);
     opacity: 1;
   }
 }
 
 /* control center */
 .control-center {
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(255, 255, 255, 1);
+  border: solid 2px black;
   margin: 10px;
   padding: 0;
-  animation: slideIn 0.15s ease-in-out;
+  animation: slideIn 0.4s cubic-bezier(1,0,0,1);;
 }
 
 /* common */
 /* notification content is styled isntead of notification to separate it with icon */
-.notification-row .notification-background .notification .notification-content ,
+.notification-row .notification-background .notification .notification-content,
 .close-button,
 .notification .image {
   border-radius: 0;
-  background: black;
+  background: white;
   border: 5px solid white;
   box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.4);
+  border: solid 2px black;
 }
 
 /* notifications */
@@ -54,7 +58,7 @@
   padding: 5px
 }
 
-.notification-row .notification-background .notification .notification-content  {
+.notification-row .notification-background .notification .notification-content {
   margin: 0 10px;
   padding: 10px;
   transform: skewX(2deg) skewY(-1deg) scale(0.9);
@@ -62,61 +66,18 @@
   transition: all 0.2s;
 }
 
-.notification-background .notification:hover .notification-content  {
+.notification-background .notification:hover .notification-content {
   transform: none;
 }
 
-.notification-row .notification-background .notification:active .notification-content  {
+.notification-row .notification-background .notification:active .notification-content {
   transition: none;
   transform: skewX(2deg) skewY(-1deg) scale(0.8);
 }
 
-.notification-row .notification-background .notification:hover .notification-content  * {
-  /* font-family: Caveat brush; */
-  color: white;
+.notification-row .notification-background .notification:hover .notification-content * {
+  color: black;
   --highlight-color: #8d3290;
-  text-shadow:
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color),
-    0px 0px 4px var(--highlight-color);
 }
 
 /* icon */
@@ -150,78 +111,26 @@
 /* anyways since i'm styling the notification content, groups are now broken, because the content don't render when the group isn't expanded */
 /* doesn't look the best but it does it for now */
 .notification-group {
-  background: radial-gradient(
-    ellipse,
-    rgba(255, 255, 255, 0.4) 40%,
-    rgba(70, 60, 90, 0) 70%
-  );
+  background: radial-gradient(ellipse,
+      rgba(255, 255, 255, 0.4) 40%,
+      rgba(70, 60, 90, 0) 70%);
 }
 
 /* buttons */
 .widget-buttons-grid .text-button {
   border-radius: 6px;
-  text-shadow:
-    0px 0px 5px white,
-    0px 0px 5px white,
-    0px 0px 7px white,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black;
 }
 
 .widget-buttons-grid .text-button:hover *,
 .widget-buttons-grid .text-button.toggle:checked * {
   font-family:
-    Caveat Brush,
+    Adwaita Sans,
     Monofoki Nerd Font,
     Zen Maru Gothic,
     ZCOOL KuaiLe;
-  text-shadow:
-    0px 0px 7px white,
-    0px 0px 7px white,
-    0px 0px 12px white,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black;
 }
 
-.widget-buttons-grid .text-button:active *, 
-.widget-buttons-grid .text-button.toggle:checked * {
-  text-shadow:
-    0px 0px 7px white,
-    0px 0px 20px white,
-    0px 0px 20px white,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black,
-    0px 0px 2px black;
-}
+.widget-buttons-grid .text-button:active *,
+.widget-buttons-grid .text-button.toggle:checked * {}
 
 /* TODO mpris */
-

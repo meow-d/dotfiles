@@ -4,7 +4,7 @@
   "notification-2fa-action": false,
   "notification-inline-replies": false,
 
-  "text-empty": "all alone...",
+  "text-empty": "all alone... (╥﹏╥)",
 
   "widgets": [
     "buttons-grid",
@@ -52,7 +52,7 @@
           "update-command": "swaync-client --get-dnd"
         },
         {
-          "label": "CLEAR ALL",
+          "label": "Clear all ><",
           "type": "normal",
           "command": "swaync-client --close-all"
         }
