@@ -74,8 +74,9 @@ fisher install kidonng/zoxide.fish
   - latte dock
 
 - terminal:
-  - wezterm
   - zsh
+  - bash
+  - wezterm
 
 - editor:
   - micro
