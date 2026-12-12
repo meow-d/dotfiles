@@ -10,10 +10,9 @@ personal dotfiles, managed using yadm, not intended for public use obviously. sc
 - desktop:
   - niri
   - mako
-  - walker
+  - fuzzel
   - waybar
   - wlogout
-  - [mizuena wallpaper by ルシュ](https://www.pixiv.net/en/artworks/109913151)
 
 - terminal:
   - kitty
@@ -67,7 +66,7 @@ fisher install kidonng/zoxide.fish
 
 ## included but no longer using
 - desktop:
-  - fuzzel
+  - walker
   - kde plasma
     - i gotta be honest i'm not sure if the correct files are added, kde configs are a mess
     - modified the chromeos theme's window decoration, to match terminal theme
