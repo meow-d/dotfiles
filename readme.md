@@ -9,7 +9,7 @@ personal dotfiles, managed using yadm, not intended for public use obviously. sc
 
 - desktop:
   - niri
-  - mako
+  - swaync
   - fuzzel
   - waybar
   - wlogout
@@ -71,6 +71,7 @@ fisher install kidonng/zoxide.fish
     - i gotta be honest i'm not sure if the correct files are added, kde configs are a mess
     - modified the chromeos theme's window decoration, to match terminal theme
   - latte dock
+  - mako
 
 - terminal:
   - zsh
