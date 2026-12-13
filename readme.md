@@ -13,6 +13,7 @@ personal dotfiles, managed using yadm, not intended for public use obviously. sc
   - fuzzel
   - waybar
   - wlogout
+  - cava-bg + custom background thingy
 
 - terminal:
   - kitty
@@ -72,6 +73,7 @@ fisher install kidonng/zoxide.fish
     - modified the chromeos theme's window decoration, to match terminal theme
   - latte dock
   - mako
+  - swaybg
 
 - terminal:
   - zsh
