@@ -26,15 +26,29 @@ switch $theme
             set theme night
         end
     case day night
+    case plain
     case '*'
-        echo "usage: theme day|night|toggle" >&2
+        echo "usage: theme day|night|plain|toggle" >&2
         exit 1
 end
 
-yadm config local.class $theme
+if test $theme = plain
+    set class day
+else
+    set class $theme
+end
+
+yadm config local.class $class
 yadm alt
 
-systemctl --user start shader-bg
+if test $theme = plain
+    systemctl --user disable --now shader-bg
+    systemctl --user enable --now swaybg
+else
+    systemctl --user disable --now swaybg
+    systemctl --user enable --now shader-bg
+end
+niri msg action do-screen-transition -d 1200 &
 niri msg action load-config-file
 pkill -SIGUSR2 waybar
 swaync-client -rs

@@ -4,6 +4,8 @@ After=graphical-session.target
 Requisite=graphical-session.target
 
 [Service]
-;ExecStart=/usr/bin/swaybg -c ffffff -m fill -i "%h/Pictures/art/art more like goals/89204270_p11.jpg"
 ExecStart=%h/.local/bin/theme-wallpaper
 Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target
