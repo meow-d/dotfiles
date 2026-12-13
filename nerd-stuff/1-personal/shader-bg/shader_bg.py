@@ -23,9 +23,7 @@ import OpenGL.GL as gl
 
 WALLPAPER = {
     "day": os.path.expanduser("~/Pictures/art/art more like goals/89204270_p11.jpg"),
-    "night": os.path.expanduser(
-        "~/Pictures/art/art more like goals/sample_4c2e98facc856eb70fdd3da9e707b70b16e5a479.jpg"
-    ),
+    "night": os.path.expanduser( "~/Pictures/art/art more like goals/sample_4c2e98facc856eb70fdd3da9e707b70b16e5a479.jpg"),
 }
 CAVA = os.path.expanduser("~/.local/bin/cava")
 if not os.path.exists(CAVA):
