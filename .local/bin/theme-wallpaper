@@ -1,0 +1,7 @@
+#!/usr/bin/env fish
+
+if test (yadm config --get local.class) = night
+    exec swaybg -c 0d070b -m fill -i "$HOME/Pictures/art/art more like goals/sample_4c2e98facc856eb70fdd3da9e707b70b16e5a479.jpg"
+else
+    exec swaybg -c ffffff -m fill -i "$HOME/Pictures/art/art more like goals/89204270_p11.jpg"
+end

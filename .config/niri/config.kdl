@@ -56,21 +56,6 @@ layout {
         bottom -15
     }
 
-    focus-ring {
-        width 2
-        active-color "#2D1F42"
-        // active-gradient from="#C4DDF2" to="#2D1F42" angle=0
-    }
-
-    shadow {
-        on
-        draw-behind-window false
-        softness 10 
-        spread 3
-        offset x=0 y=0
-        color "#C4DDF2"
-        inactive-color "#0000"
-    }
 }
 
 hotkey-overlay {
@@ -96,6 +81,11 @@ overview {
 
 layer-rule {
     match namespace="^wallpaper$"
+    place-within-backdrop true
+}
+
+layer-rule {
+    match namespace="^shader-bg$"
     place-within-backdrop true
 }
 
@@ -153,7 +143,7 @@ layer-rule {
 blur {
     passes 1
     offset 5.0
-    noise 0.05
+    noise 0.02
     saturation 1
 }
 
@@ -341,4 +331,8 @@ binds {
     Mod+Shift+E { quit; }
     Ctrl+Alt+Delete { quit; }
     Mod+Shift+P { power-off-monitors; }
+
+    Mod+Shift+D hotkey-overlay-title="Toggle Theme" { spawn "sh" "-c" "$HOME/.local/bin/theme toggle"; }
 }
+
+include "colors.kdl"

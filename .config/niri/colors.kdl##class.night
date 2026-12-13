@@ -1,0 +1,25 @@
+layout {
+    focus-ring {
+        width 2
+        active-gradient from="#F06A9A" to="#C21F31" angle=45
+    }
+
+    shadow {
+        on
+        draw-behind-window false
+        softness 14
+        spread 3
+        offset x=0 y=0
+        color "#C21F3144"
+        inactive-color "#0000"
+    }
+}
+
+layer-rule {
+    match namespace="^waybar$"
+
+    background-effect {
+        blur true
+        xray false
+    }
+}

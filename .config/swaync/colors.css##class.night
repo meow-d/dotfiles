@@ -1,0 +1,7 @@
+@define-color cc_bg rgba(18, 9, 14, 0.94);
+@define-color border #770E26;
+@define-color surface #160B10;
+@define-color text #F3E4E9;
+@define-color text_hover #F3E4E9;
+@define-color accent #F06A9A;
+@define-color group rgba(240, 106, 154, 0.18);

@@ -1,0 +1,14 @@
+[colors]
+background=0d070bee
+prompt=f06a9aff
+placeholder=b99aa5ff
+text=f3e4e9ff
+match=f06a9aff
+selection-match=c21f31ff
+selection=f06a9aff
+selection-text=0d070bff
+border=c21f31ff
+
+[border]
+width=2
+radius=20

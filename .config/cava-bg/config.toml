@@ -1,0 +1,25 @@
+[general]
+framerate = 30
+dynamic_colors = false
+corner_radius = 0.0
+preferred_output = "eDP-1"
+
+[general.background_color]
+hex = "#000000"
+alpha = 0.0
+
+[bars]
+amount = 96
+gap = 0.2
+bar_alpha = 0.35
+height_scale = 0.55
+
+[colors]
+gradient_color_1 = "#C21F31"
+gradient_color_2 = "#F06A9A"
+gradient_color_3 = "#F3B8C4"
+gradient_color_4 = "#FFD1DC"
+
+[smoothing]
+monstercat = 0
+noise_reduction = 0.0

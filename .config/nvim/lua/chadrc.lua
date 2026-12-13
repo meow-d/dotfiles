@@ -5,8 +5,10 @@
 ---@type ChadrcConfig
 local M = {}
 
+local class = vim.fn.systemlist({ "yadm", "config", "--get", "local.class" })[1]
+
 M.base46 = {
-  theme = "oceanic-light",
+  theme = class == "night" and "catppuccin" or "oceanic-light",
   transparency = true,
 
   hl_add = {

@@ -1,0 +1,9 @@
+@define-color bar_bg rgba(13, 7, 11, 0.62);
+@define-color bar_border rgba(240, 106, 154, 0.45);
+@define-color text #F3E4E9;
+@define-color text_hover #F06A9A;
+@define-color tooltip_bg #160B10;
+@define-color tooltip_border #C21F31;
+@define-color tooltip_text #F3E4E9;
+@define-color accent #F06A9A;
+@define-color bar_glow rgba(240, 106, 154, 0.20);

@@ -1,0 +1,14 @@
+[colors]
+background=ffffffaa
+prompt=000000ff
+placeholder=000000ff
+text=000000ff
+match=000000ff
+selection-match=000000ff
+selection=00000022
+selection-text=000000ff
+border=000000ff
+
+[border]
+width=2
+radius=20

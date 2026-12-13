@@ -1,0 +1,49 @@
+#!/usr/bin/env fish
+
+function reload-kitty-config
+  for socket in $XDG_RUNTIME_DIR/kitty-sock*
+    test -S $socket; and kitten @ --to unix:$socket load-config
+  end
+end
+
+function reload-nvim-theme
+  for socket in $XDG_RUNTIME_DIR/nvim.*
+    test -S $socket; and nvim --server $socket --remote-send ':lua ThemeSync()<cr>' 2>/dev/null
+  end
+end
+
+set theme $argv[1]
+
+if test -z "$theme"
+    set theme (yadm config --get local.class)
+end
+
+switch $theme
+    case toggle
+        if test (yadm config --get local.class) = night
+            set theme day
+        else
+            set theme night
+        end
+    case day night
+    case '*'
+        echo "usage: theme day|night|toggle" >&2
+        exit 1
+end
+
+yadm config local.class $theme
+yadm alt
+
+systemctl --user start shader-bg
+niri msg action load-config-file
+pkill -SIGUSR2 waybar
+swaync-client -rs
+reload-kitty-config
+reload-nvim-theme
+
+if test $theme = night
+    systemctl --user reset-failed cava-bg 2>/dev/null
+    systemctl --user start cava-bg
+else
+    systemctl --user stop cava-bg
+end

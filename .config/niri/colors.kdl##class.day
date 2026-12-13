@@ -1,0 +1,16 @@
+layout {
+    focus-ring {
+        width 2
+        active-color "#2D1F42"
+    }
+
+    shadow {
+        on
+        draw-behind-window false
+        softness 10
+        spread 3
+        offset x=0 y=0
+        color "#C4DDF2"
+        inactive-color "#0000"
+    }
+}

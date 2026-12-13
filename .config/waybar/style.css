@@ -1,3 +1,5 @@
+@import url("colors.css");
+
 /* === global === */
 * {
   font-family:
@@ -7,11 +9,13 @@
     ZCOOL KuaiLe;
   font-size: 14pt;
   font-weight: 300;
-  color: black;
+  color: @text;
 }
 
 #waybar {
-  background-color: rgba(0, 0, 0, 0);
+  background-color: @bar_bg;
+  border-top: 1px solid @bar_border;
+  box-shadow: 0 -2px 10px @bar_glow;
 }
 
 #waybar>* {
@@ -29,15 +33,20 @@
 #workspaces button:hover>*,
 .module:hover>*,
 .module:hover {
-  color: #555;
+  color: @text_hover;
 }
 
 #waybar.hidden {
   opacity: 0.5;
 }
 
+#custom-theme {
+  color: @accent;
+  font-size: 18pt;
+  padding: 0 12px;
+}
+
 /* === workspaces === */
-/* override our hover and default styles... */
 #workspaces:hover {
   font-weight: 700;
   font-style: normal;
@@ -47,9 +56,9 @@
   background-color: transparent;
 }
 
-/* the rest */
 #workspaces button.active>* {
   text-decoration: solid underline;
+  color: @accent;
 }
 
 #workspaces button:hover>* {
@@ -59,9 +68,9 @@
 /* === tooltip and tray menu === */
 tooltip,
 #tray menu {
-  background-color: white;
-  border: solid 2px black;
-  color: black;
+  background-color: @tooltip_bg;
+  border: solid 2px @tooltip_border;
+  color: @tooltip_text;
 }
 
 tooltip box {
@@ -71,49 +80,3 @@ tooltip box {
 tooltip label {
   text-shadow: none;
 }
-
-/* === module colors === */
-/*
-#clock {
-background-color: #89b4fa;
-}
-#custom-power {
-background-color: #f38ba8;
-}
-#custom-reboot {
-background-color: #a6e3a1;
-}
-#bluetooth {
-background-color: #f9e2af;
-}
-#battery {
-background-color: #cba6f7;
-}
-#pulseaudio {
-background-color: #89dceb;
-}
-#backlight {
-background-color: #a6a3a1;
-}
-#custom-temperature {
-background-color: #74c7ec;
-}
-#memory {
-background-color: #f7768e;
-}
-#cpu {
-background-color: #f38ba8;
-}
-#network {
-background-color: #fab387;
-}
-#custom-lock {
-background-color: #94e2d5;
-}
-#window {
-background-color: #74c7ec;
-}
-#tray {
-background-color: rgba(36, 36, 52, 1);
-}
-*/

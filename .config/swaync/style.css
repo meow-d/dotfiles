@@ -1,3 +1,5 @@
+@import url("colors.css");
+
 /* fonts */
 * {
   font-family:
@@ -7,7 +9,7 @@
     ZCOOL KuaiLe;
   font-size: 16pt;
   font-weight: normal;
-  color: black;
+  color: @text;
 }
 
 /* unset styles */
@@ -18,12 +20,10 @@
   box-shadow: none;
 }
 
-
 /* animations */
 @keyframes slideIn {
   from {
     transform: translateX(500px);
-    /* opacity: 0; */
   }
 
   to {
@@ -34,28 +34,27 @@
 
 /* control center */
 .control-center {
-  background: rgba(255, 255, 255, 1);
-  border: solid 2px black;
+  background: @cc_bg;
+  border: solid 2px @border;
+  box-shadow: 0 0 30px rgba(240, 106, 154, 0.25);
   margin: 10px;
   padding: 0;
-  animation: slideIn 0.4s cubic-bezier(1,0,0,1);;
+  animation: slideIn 0.4s cubic-bezier(1,0,0,1);
 }
 
 /* common */
-/* notification content is styled isntead of notification to separate it with icon */
 .notification-row .notification-background .notification .notification-content,
 .close-button,
 .notification .image {
   border-radius: 0;
-  background: white;
-  border: 5px solid white;
+  background: @surface;
+  border: solid 2px @border;
   box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.4);
-  border: solid 2px black;
 }
 
 /* notifications */
 .notification-row .notification-background .notification {
-  padding: 5px
+  padding: 5px;
 }
 
 .notification-row .notification-background .notification .notification-content {
@@ -76,8 +75,8 @@
 }
 
 .notification-row .notification-background .notification:hover .notification-content * {
-  color: black;
-  --highlight-color: #8d3290;
+  color: @text_hover;
+  --highlight-color: @accent;
 }
 
 /* icon */
@@ -108,12 +107,8 @@
 }
 
 /* group */
-/* anyways since i'm styling the notification content, groups are now broken, because the content don't render when the group isn't expanded */
-/* doesn't look the best but it does it for now */
 .notification-group {
-  background: radial-gradient(ellipse,
-      rgba(255, 255, 255, 0.4) 40%,
-      rgba(70, 60, 90, 0) 70%);
+  background: radial-gradient(ellipse, @group 40%, transparent 70%);
 }
 
 /* buttons */
@@ -129,8 +124,3 @@
     Zen Maru Gothic,
     ZCOOL KuaiLe;
 }
-
-.widget-buttons-grid .text-button:active *,
-.widget-buttons-grid .text-button.toggle:checked * {}
-
-/* TODO mpris */

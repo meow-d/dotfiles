@@ -1,0 +1,6 @@
+@define-color overlay rgba(8, 4, 7, 0.78);
+@define-color button_bg #160B10;
+@define-color button_text #F3E4E9;
+@define-color button_hover #3A1520;
+@define-color border #3A1520;
+@define-color accent #F06A9A;

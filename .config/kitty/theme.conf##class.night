@@ -1,0 +1,33 @@
+# crimson night
+background            #0D070B
+foreground            #F3E4E9
+cursor                #F06A9A
+cursor_text_color     #0D070B
+
+selection_background  #3A1520
+selection_foreground  #F3E4E9
+
+active_tab_background   #F06A9A
+active_tab_foreground   #0D070B
+inactive_tab_background #160B10
+inactive_tab_foreground #B99AA5
+tab_bar_background      #0D070B
+
+color0  #1A0D12
+color8  #4A2733
+color1  #E4576B
+color9  #FF9AAF
+color2  #8FBF9F
+color10 #A8D8B9
+color3  #E0A06A
+color11 #F2C08A
+color4  #9D8FC7
+color12 #B7A4E8
+color5  #D06A8A
+color13 #F08AA8
+color6  #6FA8A0
+color14 #8FCFC4
+color7  #D9BFC7
+color15 #F3E4E9
+
+background_opacity 0.88

@@ -130,8 +130,8 @@ abbr --add gstp "git stash pop"
 alias docker=podman
 
 
-### fastfetch
+### interactive
 if status is-interactive; and string match -r "xterm-kitty|xterm-ghostty" $TERM -q
-    fastfetch
+  fastfetch
 end
 

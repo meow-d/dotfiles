@@ -1,53 +1,32 @@
+@import url("colors.css");
+
 * {
   background-image: none;
   box-shadow: none;
 }
 
 window {
-  background-color: rgba(12, 12, 12, 0.7);
+  background-color: @overlay;
 }
 
 button {
   border-radius: 10px;
+  border: 1px solid @border;
   margin: 6px;
 
-  color: #4C3B45;
+  color: @button_text;
   font-family: Mononoki Nerd Font;
   font-weight: bolder;
   font-size: 40px;
 
-  background-color: #E5CFF8;
+  background-color: @button_bg;
   background-repeat: no-repeat;
   background-position: center;
   background-size: 15%;
 }
 
 button:focus, button:active, button:hover {
-  background-color: #C2A6F3;
-  outline-style: none;
+  background-color: @button_hover;
+  outline: 2px solid @accent;
+  outline-offset: -4px;
 }
-
-/*
-#lock {
-  background-image: image(url("/usr/share/wlogout/icons/lock.png"), url("/usr/local/share/wlogout/icons/lock.png"));
-}
-
-#logout {
-  background-image: image(url("/usr/share/wlogout/icons/logout.png"), url("/usr/local/share/wlogout/icons/logout.png"));
-}
-
-#suspend {
-  background-image: image(url("/usr/share/wlogout/icons/suspend.png"), url("/usr/local/share/wlogout/icons/suspend.png"));
-}
-
-#hibernate {
-  background-image: image(url("/usr/share/wlogout/icons/hibernate.png"), url("/usr/local/share/wlogout/icons/hibernate.png"));
-}
-
-#shutdown {
-  background-image: image(url("/usr/share/wlogout/icons/shutdown.png"), url("/usr/local/share/wlogout/icons/shutdown.png"));
-}
-
-#reboot {
-  background-image: image(url("/usr/share/wlogout/icons/reboot.png"), url("/usr/local/share/wlogout/icons/reboot.png"));
-} */

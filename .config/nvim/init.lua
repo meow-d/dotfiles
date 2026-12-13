@@ -32,11 +32,20 @@ require("lazy").setup({
 }, lazy_config)
 
 -- load theme
-dofile(vim.g.base46_cache .. "defaults")
-dofile(vim.g.base46_cache .. "statusline")
+require("base46").load_all_highlights()
 
 require "options"
 require "nvchad.autocmds"
+
+_G.ThemeSync = function()
+  local class = vim.fn.systemlist({ "yadm", "config", "--get", "local.class" })[1]
+  require("nvconfig").base46.theme = class == "night" and "catppuccin" or "oceanic-light"
+  require("base46").load_all_highlights()
+end
+
+vim.api.nvim_create_user_command("ThemeSync", function()
+  _G.ThemeSync()
+end, {})
 
 vim.schedule(function()
   require "mappings"

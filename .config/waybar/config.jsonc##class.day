@@ -10,6 +10,7 @@
 
   // enabled modules
   "modules-left": [
+    "custom/theme",
     "niri/workspaces",
     "niri/window"
   ],
@@ -24,6 +25,13 @@
   ],
 
   // module settings
+  "custom/theme": {
+    "exec": "printf '✦'",
+    "interval": "once",
+    "tooltip-format": "toggle theme",
+    "on-click": "setsid -f /home/meow_d/.local/bin/theme toggle"
+  },
+
   "pulseaudio": {
     "format": "{volume}% {icon}",
     "format-bluetooth": "{volume}% {icon}",

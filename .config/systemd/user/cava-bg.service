@@ -1,0 +1,12 @@
+[Unit]
+PartOf=graphical-session.target
+After=graphical-session.target
+Requisite=graphical-session.target
+
+[Service]
+ExecCondition=/bin/sh -c 'test "$(yadm config --get local.class)" = night'
+ExecStart=%h/.local/bin/cava-bg --config %h/.config/cava-bg/config.toml
+Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target
